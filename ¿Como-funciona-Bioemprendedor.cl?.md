@@ -5,8 +5,8 @@ Dado lo anterior, nuestro sitio funciona en base a [Jekyll](https://jekyllrb.com
 # Flujo de desarrollo
 
 1. Se escriben los archivos de texto utilizando Markdown en local.
+2. Las imágenes se suben a _B2_ y se transfieren automáticamente a _Cloudinary_. También se pueden subir directamente a _Cloudinary_.
 2. Se revisa el contenido y si está OK se realiza el _commit_ al repositorio local.
 3. Se sincroniza el repositorio local al repositorio remoto oficial en _Github_ mediante Git.
 4. El _commit_ gatilla el desarrollo continuo de _Netlify_ para comenzar la construcción del sitio mediante Jekyll.
 5. Al terminar la construcción, el sitio en HTML puro se transfiere y publica en el CDN de Netlify.
-6. Al recibir las primeras visitas el contenido estático se _cachea_ automáticamente en el CDN de Cloudflare.
